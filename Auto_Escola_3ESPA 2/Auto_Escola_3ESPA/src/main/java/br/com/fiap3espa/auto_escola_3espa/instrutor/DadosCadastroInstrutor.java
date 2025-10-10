@@ -21,6 +21,9 @@ public record DadosCadastroInstrutor(
         @Pattern(regexp = "\\d{9,11}")
         String cnh,
 
+        @NotBlank
+        String telefone,
+
         @NotNull
         Especialidade especialidade,
 
